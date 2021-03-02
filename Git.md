@@ -14,6 +14,10 @@
 
 可以這樣操作來記憶密碼憑證
 
+
+
+
+
 https://blog.miniasp.com/post/2014/05/22/Credential-Store-for-Git-HTTP-HTTPS
 
 在 **Linux** 平台下的 Git 命令，預設有提供一個名為 “cache” 的認證輔助方法(authentication helper)，可以幫你記憶輸入的密碼 15 分鐘，快取 (記憶) 的時間還可以自訂，而且密碼不會儲存到硬碟，算是一個兼具安全與便利性的方法。
