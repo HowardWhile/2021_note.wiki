@@ -76,6 +76,8 @@ https://github.com/Qv2ray/Qv2ray/releases/
 
 ### 要如何讓git透過v2ray連線
 
+https://ingingx.xyz/git%20clone%20%E4%BB%A3%E7%90%86%E4%B8%8E%E5%8A%A0%E9%80%9F/
+
 用這個指令可以設定git使用v2ray client的代理
 
 ```bash
