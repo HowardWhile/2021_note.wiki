@@ -180,6 +180,8 @@ sudo service ssh restart
 
 將連往NAS(port 7878)的所有通訊導向127.0.0.1(Port 54321)的v2ray Server
 
+-p 2121 是剛才設定的ssh server port
+
 ```bash
 ssh -NfR 7878:127.0.0.1:54321 <username>@<NAS_URL> -p 2121
 ```
