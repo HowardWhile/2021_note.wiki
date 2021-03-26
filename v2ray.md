@@ -174,6 +174,8 @@ sudo service ssh restart
 
 前往運作v2ray server的電腦
 
+**方法一**
+
 輸入以下指令開通SSH隧道
 
 將連往NAS(port 7878)的所有通訊導向127.0.0.1(Port 54321)的v2ray Server
@@ -182,7 +184,7 @@ sudo service ssh restart
 ssh -NfR 7878:127.0.0.1:54321 <username>@<NAS_URL> -p 2121
 ```
 
-或者
+**方法二**
 
 如不想打指令可以使用方便的工具[MobaXterm](https://mobaxterm.mobatek.net/)
 
@@ -190,7 +192,7 @@ ssh -NfR 7878:127.0.0.1:54321 <username>@<NAS_URL> -p 2121
 
 ![image-20210326193848056](pic/v2ray/image-20210326193848056.png)
 
-將剪頭處的`自動執行`與`斷線自動重連`圖示啟動後Start tunnel
+將箭頭處的`自動執行`與`斷線自動重連`圖示啟動後Start tunnel
 
 ![image-20210326194211683](pic/v2ray/image-20210326194211683.png)
 
@@ -220,28 +222,51 @@ https://github.com/Qv2ray/Qv2ray/releases/
 
 
 
-### 要如何讓git透過v2ray連線
+![image-20210326195755721](pic/v2ray/image-20210326195755721.png)
 
-https://ingingx.xyz/git%20clone%20%E4%BB%A3%E7%90%86%E4%B8%8E%E5%8A%A0%E9%80%9F/
+### git
 
 用這個指令可以設定git使用v2ray client的代理
 
 ```bash
-git config --global http.proxy http://127.0.0.1:1080
+git config --global http.proxy http://127.0.0.1:10809
 ```
 
-其他指令
+其他
+
+git-proxy-set.bat
 
 ```bash
-# 顯示全預設定
-git config --global --list
-# 移除代理設定
-git config --global --unset http.proxy
+@git config --global http.proxy http://127.0.0.1:10809
+@git config --global -l
+@PAUSE
+```
+
+git-proxy-unset.bat
+
+```bash
+@git config --global --unset http.proxy
+@git config --global -l
+@PAUSE
 ```
 
 
 
+### Chrome
 
+安裝SwitchyOmega配置代理伺服器
+
+![image-20210326200128128](pic/v2ray/image-20210326200128128.png)
+
+這樣切換直接連線與v2ray代理比較方便
+
+![image-20210326200224413](pic/v2ray/image-20210326200224413.png)
+
+
+
+### FileZilla
+
+![image-20210326200400008](pic/v2ray/image-20210326200400008.png)
 
 # [Home](./Home)
 
