@@ -54,5 +54,77 @@ https://www.mantisbt.org/docs/master/en-US/Admin_Guide/html/admin.config.uploads
 
 ![image-20210609013937632](pic/MantisBT/image-20210609013937632.png)
 
+---
+
+## 有關XAMPP的安全性
+
+https://jsnwork.kiiuo.com/archives/2738/xampp-mysql-phpmyadmin-%E8%A8%AD%E5%AE%9A-root-%E5%AF%86%E7%A2%BC/
+
+https://www.bos.tw/2016/09/phpmyadmin%E7%99%BB%E5%85%A5mysql%EF%BC%8C%E9%8C%AF%E8%AA%A4%E8%A8%8A%E6%81%AF%E7%82%BA-error-1130-host-xxxx-is-not-allowed-to-connect-to-this-mysql-server/
+
+https://neohsuxoops.blogspot.com/2017/10/xamppmysqlphpmyadmin.html
+
+預設的配置其實是很不安全的，只要點擊phpMyAdmin就可以連到後台修改配置。
+
+![image-20210611222106151](pic/MantisBT/image-20210611222106151.png)
+
+![image-20210611224009786](pic/MantisBT/image-20210611224009786.png)
+
+---
+
+所以會需要這樣修改
+
+**1. 刪除使用者帳號%**
+
+![image-20210611224219746](pic/MantisBT/image-20210611224219746.png)
+
+---
+
+**2. 幫root帳號設定密碼**
+
+![image-20210611224534646](pic/MantisBT/image-20210611224534646.png)
+
+![image-20210611224635823](pic/MantisBT/image-20210611224635823.png)
+
+![image-20210611224825155](pic/MantisBT/image-20210611224825155.png)
+
+當改道當前登入時會強制登出變成這樣的畫面
+
+![image-20210611225038682](pic/MantisBT/image-20210611225038682.png)
+
+接下來要直接改動phpMyAdmin的配置檔
+
+![image-20210611225129373](pic/MantisBT/image-20210611225129373.png)
+
+修改`Authentication type and info`的配置
+
+![image-20210611225334718](pic/MantisBT/image-20210611225334718.png)
+
+```php
+/* Authentication type and info */
+$cfg['Servers'][$i]['auth_type'] = 'cookie'; // 修改
+$cfg['Servers'][$i]['user'] = ''; // 修改
+$cfg['Servers'][$i]['password'] = '';
+$cfg['Servers'][$i]['extension'] = 'mysqli';
+$cfg['Servers'][$i]['AllowNoPassword'] = false; // 修改
+$cfg['Lang'] = '';
+```
+
+這樣系統就會要求輸入帳號密碼了
+
+![image-20210611230059740](pic/MantisBT/image-20210611230059740.png)
+
+
+
+記得要檢查從各種不統的網域連進來都要設定root密碼
+
+![image-20210611230219278](pic/MantisBT/image-20210611230219278.png)
+
+---
+
+
+
+
+
 # [Home](./Home)
 
