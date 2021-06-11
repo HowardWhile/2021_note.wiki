@@ -74,13 +74,13 @@ https://neohsuxoops.blogspot.com/2017/10/xamppmysqlphpmyadmin.html
 
 所以會需要這樣修改
 
-**1. 刪除使用者帳號%**
+### **1. 刪除使用者帳號%**
 
 ![image-20210611224219746](pic/MantisBT/image-20210611224219746.png)
 
 ---
 
-**2. 幫root帳號設定密碼**
+### **2. 幫root帳號設定密碼**
 
 ![image-20210611224534646](pic/MantisBT/image-20210611224534646.png)
 
@@ -120,11 +120,17 @@ $cfg['Lang'] = '';
 
 ![image-20210611230219278](pic/MantisBT/image-20210611230219278.png)
 
+離開時記得登出
+
+![image-20210611231422847](pic/MantisBT/image-20210611231422847.png)
+
 ---
 
+### **3. Mantis 配置連線MySQL的帳密**
 
+維護 `xampp\htdocs\mantis\config\config_inc.php` `$g_db_password ` 參數即可
 
-
+![image-20210611231854043](pic/MantisBT/image-20210611231854043.png)
 
 # [Home](./Home)
 
