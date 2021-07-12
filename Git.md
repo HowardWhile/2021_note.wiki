@@ -4,19 +4,23 @@
 
 ## Ubuntu沒有Sourcetree怎麼辦? 
 
+### 方法1
+
 用 Visual Studio Code + Git Graph + gitflow代替
 
 ![image-20210105161338839](pic/Git/image-20210105161338839.png)
 
 ![image-20210105161415354](pic/Git/image-20210105161415354.png)
 
-#### 每次操作都要問git伺服器的帳號密碼
+### 方法2
+
+用smartgit+
+
+https://gitee.com/pedoc/crackSmartGit
+
+## 每次操作都要問git伺服器的帳號密碼
 
 可以這樣操作來記憶密碼憑證
-
-
-
-
 
 https://blog.miniasp.com/post/2014/05/22/Credential-Store-for-Git-HTTP-HTTPS
 
@@ -39,6 +43,26 @@ git config --global credential.helper 'cache --timeout 3600'
 ```
 git config --global credential.helper store
 ```
+
+
+
+## Git 怎麼透過代理伺服器連線
+
+```bash
+git config --global http.proxy 127.0.0.1:10809
+git config --global -l
+PAUSE
+```
+
+unset
+
+```bash
+git config --global --unset http.proxy
+git config --global -l
+PAUSE
+```
+
+
 
 
 
