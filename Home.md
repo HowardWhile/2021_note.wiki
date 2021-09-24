@@ -20,7 +20,7 @@
 
 ### [MantisBT](MantisBT)
 
-[Word](MantisBT)
+### [Word](Word)
 
 
 
