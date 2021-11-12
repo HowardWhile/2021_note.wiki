@@ -223,6 +223,9 @@ sudo yum install -y pgadmin4
 
 ```shell
 sudo /usr/pgadmin4/bin/setup-web.sh
+
+# 記得要開防火牆
+sudo firewall-cmd --zone=public --add-service=http
 ```
 
 ![image-20211113001740067](pic/PostgreSQL/image-20211113001740067.png)
