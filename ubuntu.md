@@ -35,6 +35,36 @@ sudo dpkg -i *.deb
 
 
 
+## ubuntu截圖的工具
+
+https://cynthiachuang.github.io/Shutter-A-Screenshot-Editor-on-Ubuntu/
+
+看起來Shutter是個好幫手![Shutter](pic/ubuntu/xqJC4QV.png)
+
+```shell
+sudo add-apt-repository ppa:linuxuprising/shutter
+sudo apt-get update
+sudo apt install shutter
+```
+
+
+
+### 怎麼讓print screen按鈕可以直接觸發Shutter
+
+https://askubuntu.com/questions/252717/how-to-make-shutter-as-the-default-screenshot-tool
+
+將原生的screenshot指令改掉，新增 `shutter -f` 與` shutter -a`到對應的熱鍵
+
+![image-20211220171530088](pic/ubuntu/image-20211220171530088.png)
+
+
+
+![image-20211220171708835](pic/ubuntu/image-20211220171708835.png)
+
+![image-20211220171804514](pic/ubuntu/image-20211220171804514.png)
+
+
+
 
 
 # [Home](./Home)

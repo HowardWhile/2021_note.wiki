@@ -199,6 +199,22 @@ psql -V
 
 
 
+### 為什麼postgres指令不能用
+
+例如 `postgres -V`
+
+裝完PostgreSQL該指令的路徑在`/usr/pgsql-12/bin/postgres` 
+
+所以只要手動將之加入PATH即可
+
+```bash
+echo 'export PATH=$PATH:/usr/pgsql-12/bin/' >> ~/.bashrc
+```
+
+
+
+
+
 
 
 ## 管理工具
